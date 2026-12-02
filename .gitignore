@@ -221,3 +221,44 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Local hardware configuration
+config/hardware.local.yaml
+
+# Camera captures and training data
+data/captures/*
+data/calibration/*
+data/led_maps/*
+data/datasets/
+
+# Preserve data directory structure
+!data/captures/.gitkeep
+!data/calibration/.gitkeep
+!data/led_maps/.gitkeep
+
+# Machine learning artifacts
+checkpoints/
+models/
+*.pt
+*.pth
+*.onnx
+runs/
+
+# IDE configuration
+.vscode/
+
+# Logs and generated output
+logs/
+outputs/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
