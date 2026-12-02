@@ -1,4 +1,3 @@
-
 from christmas_lights.hardware.led_controller import RGB, LEDController
 
 

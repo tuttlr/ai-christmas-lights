@@ -1,4 +1,3 @@
-
 import colorsys
 
 import cv2

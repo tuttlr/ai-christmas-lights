@@ -1,4 +1,3 @@
-
 import pytest
 
 from christmas_lights.hardware.simulator import SimulatedLEDController

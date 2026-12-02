@@ -1,4 +1,3 @@
-
 from abc import ABC, abstractmethod
 
 RGB = tuple[int, int, int]
@@ -46,8 +45,5 @@ class LEDController(ABC):
         if len(color) != 3:
             raise ValueError("Color must contain three RGB channels.")
 
-        if not all(
-            type(channel) is int and 0 <= channel <= 255
-            for channel in color
-        ):
+        if not all(type(channel) is int and 0 <= channel <= 255 for channel in color):
             raise ValueError("RGB channels must be integers from 0 to 255.")
